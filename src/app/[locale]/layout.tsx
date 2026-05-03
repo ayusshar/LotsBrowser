@@ -5,7 +5,6 @@ import { Providers } from '../providers';
 import { LocaleSwitcher } from '@/components/LocaleSwitcher';
 import { LogoutButton } from '@/components/LogoutButton';
 import { PageTransition } from '@/components/PageTransition';
-import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { cookies } from 'next/headers';
 import { SESSION_COOKIE } from '@/lib/session';
@@ -40,12 +39,9 @@ export default async function LocaleLayout({ children, params }: LocaleLayoutPro
           <Providers>
             <header className="sticky top-0 z-30 border-b border-gray-200 bg-white px-4 py-3 shadow-sm">
               <div className="mx-auto flex max-w-7xl items-center justify-between">
-                <Link
-                  href={`/${locale}/lots`}
-                  className="text-lg font-bold text-blue-700 hover:text-blue-800"
-                >
+                <span className="text-lg font-bold text-blue-700">
                   LotsBrowser
-                </Link>
+                </span>
                 <div className="flex items-center gap-4">
                   <LocaleSwitcher />
                   {isLoggedIn && <LogoutButton />}
