@@ -25,9 +25,19 @@ const FILTERS: LotFilters = { search: '', sort: 'closesAt_asc', status: [] };
 
 function makeWrapper() {
   const client = new QueryClient({ defaultOptions: { queries: { retry: false }, mutations: { retry: false } } });
-  return ({ children }: { children: React.ReactNode }) => (
-    <QueryClientProvider client={client}>{children}</QueryClientProvider>
-  );
+  function TestWrapper({
+    children,
+  }: {
+    children: React.ReactNode;
+  }) {
+    return (
+      <QueryClientProvider client={client}>
+        {children}
+      </QueryClientProvider>
+    );
+  }
+
+  return TestWrapper;
 }
 
 describe('PlaceOfferDialog — integration', () => {
