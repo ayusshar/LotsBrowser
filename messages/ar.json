@@ -1,0 +1,69 @@
+{
+  "nav": {
+    "lots": "المزادات",
+    "login": "تسجيل الدخول",
+    "logout": "تسجيل الخروج"
+  },
+  "locale": {
+    "en": "الإنجليزية",
+    "ar": "العربية"
+  },
+  "lots": {
+    "title": "المزادات",
+    "emptyNoLots": "لا توجد مزادات متاحة حالياً.",
+    "emptyFiltered": "لا توجد مزادات تطابق عوامل التصفية.",
+    "clearFilters": "مسح التصفية",
+    "loadingMore": "جارٍ التحميل…",
+    "endOfList": "لقد رأيت جميع المزادات.",
+    "closesAt": "ينتهي في",
+    "topOffer": "أعلى عرض",
+    "myLastOffer": "عرضي الأخير",
+    "noOffer": "لا توجد عروض بعد"
+  },
+  "filters": {
+    "filtersTitle": "الفلاتر",
+    "searchPlaceholder": "ابحث عن مزاد…",
+    "statusLabel": "الحالة",
+    "sortLabel": "ترتيب حسب",
+    "sortClosingSoonest": "الأقرب للإغلاق",
+    "sortHighestOffer": "أعلى عرض",
+    "allStatuses": "جميع الحالات"
+  },
+  "status": {
+    "Open": "مفتوح",
+    "Closingsoon": "يغلق قريباً",
+    "Closed": "مغلق",
+    "Awarded": "تمت الترسية"
+  },
+  "offer": {
+    "placeOffer": "تقديم عرض",
+    "dialogTitle": "تقديم عرض",
+    "amountLabel": "مبلغ العرض",
+    "amountPlaceholder": "0.00",
+    "submit": "إرسال العرض",
+    "submitting": "جارٍ الإرسال…",
+    "successMessage": "تم تقديم عرضك.",
+    "errorRetry": "حاول مجدداً",
+    "cancel": "إلغاء",
+    "offlineError": "يبدو أنك غير متصل بالإنترنت. يرجى التحقق من اتصالك والمحاولة مجدداً.",
+    "noPermission": "ليس لديك صلاحية لتقديم العروض",
+    "currentTopOffer": "أعلى عرض حالي",
+    "closesAt": "ينتهي في"
+  },
+  "validation": {
+    "amountRequired": "يرجى إدخال مبلغ.",
+    "amountPositive": "يجب أن يكون المبلغ أكبر من الصفر.",
+    "amountPrecision": "يجب ألا يتجاوز المبلغ منزلتين عشريتين."
+  },
+  "login": {
+    "title": "تسجيل الدخول",
+    "fullUser": "تسجيل الدخول كمستخدم كامل الصلاحيات",
+    "readonlyUser": "تسجيل الدخول كمستخدم للقراءة فقط",
+    "fullUserDesc": "يمكنه عرض المزادات وتقديم العروض.",
+    "readonlyUserDesc": "يمكنه عرض المزادات فقط."
+  },
+  "error": {
+    "generic": "حدث خطأ ما. يرجى المحاولة مجدداً.",
+    "unauthorized": "انتهت جلستك. يرجى تسجيل الدخول مجدداً."
+  }
+}

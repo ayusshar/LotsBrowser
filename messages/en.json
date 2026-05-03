@@ -1,0 +1,69 @@
+{
+  "nav": {
+    "lots": "Lots",
+    "login": "Login",
+    "logout": "Logout"
+  },
+  "locale": {
+    "en": "English",
+    "ar": "Arabic"
+  },
+  "lots": {
+    "title": "Lots",
+    "emptyNoLots": "No lots are available right now.",
+    "emptyFiltered": "No lots match your filters.",
+    "clearFilters": "Clear filters",
+    "loadingMore": "Loading more...",
+    "endOfList": "You've seen all lots.",
+    "closesAt": "Closes",
+    "topOffer": "Top offer",
+    "myLastOffer": "My last offer",
+    "noOffer": "No offers yet"
+  },
+  "filters": {
+    "filtersTitle": "Filters",
+    "searchPlaceholder": "Search lots…",
+    "statusLabel": "Status",
+    "sortLabel": "Sort by",
+    "sortClosingSoonest": "Closing soonest",
+    "sortHighestOffer": "Highest offer",
+    "allStatuses": "All statuses"
+  },
+  "status": {
+    "Open": "Open",
+    "Closingsoon": "Closing soon",
+    "Closed": "Closed",
+    "Awarded": "Awarded"
+  },
+  "offer": {
+    "placeOffer": "Place offer",
+    "dialogTitle": "Place an offer",
+    "amountLabel": "Your offer amount",
+    "amountPlaceholder": "0.00",
+    "submit": "Submit offer",
+    "submitting": "Submitting…",
+    "successMessage": "Your offer has been placed.",
+    "errorRetry": "Try again",
+    "cancel": "Cancel",
+    "offlineError": "You appear to be offline. Please check your connection and try again.",
+    "noPermission": "You don't have permission to place offers",
+    "currentTopOffer": "Current top offer",
+    "closesAt": "Closes at"
+  },
+  "validation": {
+    "amountRequired": "Please enter an amount.",
+    "amountPositive": "Amount must be greater than zero.",
+    "amountPrecision": "Amount must have at most 2 decimal places."
+  },
+  "login": {
+    "title": "Sign in",
+    "fullUser": "Sign in as Full User",
+    "readonlyUser": "Sign in as Read-only User",
+    "fullUserDesc": "Can view lots and place offers.",
+    "readonlyUserDesc": "Can view lots only."
+  },
+  "error": {
+    "generic": "Something went wrong. Please try again.",
+    "unauthorized": "Your session has expired. Please sign in again."
+  }
+}
