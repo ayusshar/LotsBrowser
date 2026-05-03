@@ -31,6 +31,11 @@ export async function POST(
     return NextResponse.json({ error: 'Lot is no longer accepting offers' }, { status: 422 });
   }
 
+  // ~20% failure probably
+  if (Math.random() < 0.2) {
+    return NextResponse.json({ error: 'Internal server error. Please try again.' }, { status: 500 });
+  }
+
   const body = (await request.json()) as { amount?: unknown };
   const amount = Number(body.amount);
 
